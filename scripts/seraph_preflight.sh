@@ -3,15 +3,15 @@
 # Validate the Seraph runtime before submitting sbatch jobs.
 # Usage:
 #   bash scripts/seraph_preflight.sh
-#   SERAPH_USER=zoo CONDA_ENV=catboost_prediction bash scripts/seraph_preflight.sh
+#   SERAPH_USER=zoo CONDA_ENV=catboost bash scripts/seraph_preflight.sh
 
 set -euo pipefail
 
 SERAPH_USER="${SERAPH_USER:-$USER}"
-PROJECT_DIR="${PROJECT_DIR:-/data/${SERAPH_USER}/capstone/catboost_prediction}"
+PROJECT_DIR="${PROJECT_DIR:-/data/${SERAPH_USER}/capstone/catboost}"
 CONDA_ROOT="${CONDA_ROOT:-/data/${SERAPH_USER}/anaconda3}"
-CONDA_ENV="${CONDA_ENV:-catboost_prediction}"
-PERSISTENT_RAW_DIR="${PERSISTENT_RAW_DIR:-/data/${SERAPH_USER}/capstone/borg_raw}"
+CONDA_ENV="${CONDA_ENV:-catboost}"
+PERSISTENT_RAW_DIR="${PERSISTENT_RAW_DIR:-/data/${SERAPH_USER}/capstone/borg_data}"
 OUTPUT_ROOT="${OUTPUT_ROOT:-/data/${SERAPH_USER}/capstone/outputs}"
 LOCAL_ROOT="${LOCAL_ROOT:-/local_datasets/${SERAPH_USER}}"
 
